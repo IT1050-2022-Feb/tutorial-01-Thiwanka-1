@@ -13,6 +13,18 @@ sum = 1+2+3+...+10 = 55 */
 
 #include <stdio.h>
 int main() {
+
+  int num ,i, sum;
+
+  printf("Enter a Number : ");
+  scanf("%d", &num);
+
+  for(i=1;i<=num;i++){
+    sum = sum + i;
+  }
+
+  printf("Sum is : %d", sum);
+  
   
   return 0;
 }
